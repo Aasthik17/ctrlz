@@ -85,6 +85,7 @@ This is v1: local filesystem protection on a single machine. It does not yet pro
 ## How it's built
 
 The full technical design, including the exact git plumbing ctrlz uses underneath, is in `docs/SPEC.md`.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aasthik17/ctrlz?utm_source=readme&utm_medium=badge)
 
 ## Contributing
 
